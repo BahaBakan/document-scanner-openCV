@@ -1,0 +1,14 @@
+# Program çıktıları (örnekler examples/ klasöründe tutulur)
+/debug_*.png
+/warped.png
+/scanned.png
+/out_*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editör
+.vscode/
